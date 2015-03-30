@@ -2,7 +2,13 @@ Tento projekt je vypracováván jako týmová semestrální práce na předmět 
 
 ### Specifikace
 ***
-
+**[Obecný popis projektu](https://github.com/Sekiphp/ZSWI_monitoring/wiki/Obecný-popis-projektu)<br/>**
+**[Funkce systému](https://github.com/Sekiphp/ZSWI_monitoring/wiki/Funkce-systému)<br/>**
+**[Požadavky na vnější rozhraní](https://github.com/Sekiphp/ZSWI_monitoring/wiki/Požadavky-na-vnějš%C3%AD-rozhran%C3%AD)<br/>**
+**[Další mimofunkční požadavky](https://github.com/Sekiphp/ZSWI_monitoring/wiki/Dalš%C3%AD-mimofunkčn%C3%AD-požadavky)<br/>**
 
 ### Objektový návrh
 ***
+**[Kontext a architektura systému](https://github.com/Sekiphp/ZSWI_monitoring/wiki/Kontext-a-architektura-systému)<br/>**
+**[Typy informací zpracovávané systémem](https://github.com/Sekiphp/ZSWI_monitoring/wiki/Typy-informac%C3%AD-zpracovávané-systémem)<br/>**
+**[Návrh systému](https://github.com/Sekiphp/ZSWI_monitoring/wiki/Návrh-systému)<br/>**
