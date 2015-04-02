@@ -8,11 +8,11 @@ Tato aplikace bude používána ke zjišťování aktuálního stavu daných kom
 
 ### Třídy uživatelů
 ***
-Aplikace je navzdory předpokládané jednoduchosti ovládání určená pro technicky zdatné uživatele, neboť se jedná o podpůrnou monitorovací službu. Všichni uživatelé aplikace budou vyu-žívat stejného rozhraní – žádné administrátorské účty s vyššími oprávněními nejsou vyžadovány.
+Aplikace je navzdory předpokládané jednoduchosti ovládání určená pro technicky zdatné uživatele, neboť se jedná o podpůrnou monitorovací službu. Všichni uživatelé aplikace budou využívat stejného rozhraní – žádné administrátorské účty s vyššími oprávněními nejsou vyžadovány.
 
 ### Provozní prostředí
 ***
-Jelikož se jedná o klientskou aplikaci, hardware, typ a verze OS, zeměpisné umístění uživatelů: nelze určit a není směrodatné.
+Jelikož se jedná o klientskou aplikaci, hardware, typ či verzi OS ani zeměpisné umístění uživatelů nelze určit a není směrodatné.
 
 * zeměpisné umístění serverů a databází: ČR
 * spolupracuje pouze s vystavenou REST WS
@@ -22,12 +22,12 @@ Službu mohou využívat lidé nezávisle na zeměpisné poloze, užitému angli
 
 ### Omezení návrhu a implementace
 ***
-Aplikace musí být naprogramována v jazyce Java, k vytvoření GUI musí být použita grafická knihovna JavaFX, pro logování knihovna Log4J 2 a pro výměnu dat framework Spring WS. Při výměně dat je pracováno s formátem JSON. Pro verzování a synchronizaci vývoje mezi členy týmu je použita služba GitHub a pro buildování projektu a správu závislostí programu nástroj Maven. Na použitá IDE nejsou kladeny žádné zvláštní požadavky.
+Aplikace musí být naprogramována v jazyce Java, k vytvoření GUI musí být použita grafická knihovna JavaFX, pro logování knihovna Log4J 2 a pro výměnu dat framework Spring WS. Data ke zpracování jsou přijata ve formátu JSON. Pro verzování aplikace a synchronizaci vývoje mezi členy týmu je použita služba GitHub a pro buildování projektu a správu závislostí nástroj Maven. Na použitá IDE a další software nejsou kladeny žádné zvláštní požadavky.
 
 ### Uživatelská dokumentace
 ***
-Uživatelská dokumentace bude realizována pomocí wiki stránky na stránkách projektu na GitHubu (viz kapitola 1.5) a pomocí textové dokumentace ve formátu PDF.
+Uživatelská dokumentace bude realizována pomocí wiki stránek v repozitáři projektu na GitHubu (viz kapitola 1.5) a dále pomocí dokumentace ve formátu PDF.
 
 ### Předpoklady a závislosti
 ***
-Tato aplikace bude napojena na stávající komponenty většího systému. Funkce programu je tedy závislá na funkci těchto komponent (zejména Peerfile backend (dále PF)). Pokud dojde k výpadku služby PF, tento program nebude moci fungovat – zaznamená se výpadek systému.
+Tato aplikace bude napojena na stávající komponenty většího systému. Funkce programu je tedy závislá na funkci těchto komponent (zejména Peerfile backend (dále PF)). Pokud dojde k výpadku služby PF, tento program nebude moci fungovat – pak se zaznamená výpadek systému.
