@@ -1,7 +1,7 @@
 ### 4.1	Uživatelská rozhraní
 ***
 
-GUI aplikace bude sestávat z jediného hlavního okna a případně jednoduchých dialogových oken. Na vizuální podobu písma či ovládacích prvků nejsou kladeny žádné zvláštní požadavky, pravděpodobně budou použita výchozí nastavení komponent knihovny Java FX. Není vyžadována lokalizace softwaru ani možnosti usnadnění ovládání pro handicapované.<br/>
+GUI aplikace bude sestávat z jediného hlavního okna a případně jednoduchých dialogových oken. Na vizuální podobu písma či ovládacích prvků nejsou kladeny žádné zvláštní požadavky, pravděpodobně tak budou použita výchozí nastavení komponent knihovny Java FX. Není vyžadována lokalizace uživatelského rozhraní ani možnosti usnadnění ovládání pro handicapované.<br/>
 
  ![Návrh grafického uživatelského rozhraní (GUI)](https://github.com/Sekiphp/ZSWI_monitoring/blob/master/iterace/gui_wiki.png)<br/>
 4.1 Obrázek — návrh grafického uživatelského rozhraní (GUI)
@@ -10,7 +10,7 @@ GUI aplikace bude sestávat z jediného hlavního okna a případně jednoduchý
 ### 4.2	Hardwarová rozhraní
 ***
 
-V této aplikaci není třeba HW rozhraní řešit.
+V této aplikaci není třeba se HW rozhraním zabývat.
 
 ### 4.3	Softwarová rozhraní
 ***
