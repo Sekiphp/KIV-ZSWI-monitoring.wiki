@@ -1,7 +1,7 @@
 ### 5.1	Výkonnostní požadavky
 ***
 
-Nejedná se o paměťově či časově náročný program. Rychlost aplikace je závislá na rychlosti komunikace se serverem, tedy přenosu dat. Nejsou kladeny požadavky na časovou ani paměťovou náročnost. 
+Nejedná se o paměťově ani časově náročný program. Rychlost aplikace je závislá především na rychlosti komunikace se serverem, tedy přenosu dat. Nejsou kladeny požadavky na časovou ani paměťovou náročnost. 
 
 ### 5.2	Bezpečnostní požadavky
 ***
