@@ -12,3 +12,7 @@ Tento projekt je vypracováván jako týmová semestrální práce z předmětu 
 **[Kontext a architektura systému](https://github.com/Sekiphp/ZSWI_monitoring/wiki/Kontext-a-architektura-systému)<br/>**
 **[Typy informací zpracovávané systémem](https://github.com/Sekiphp/ZSWI_monitoring/wiki/Typy-informac%C3%AD-zpracovávané-systémem)<br/>**
 **[Návrh systému](https://github.com/Sekiphp/ZSWI_monitoring/wiki/Návrh-systému)<br/>**
+
+### Ostatní
+***
+**[Způsob testování produktu](https://github.com/Sekiphp/ZSWI_monitoring/wiki/Způsob-testován%C3%AD-produktu)<br/>**
