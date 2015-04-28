@@ -8,5 +8,4 @@ Program je vizuálně rozdělen na tři části. Nahoře se nachází menu pro o
 Ke spuštění činnosti programu slouží tlačítko Start, které se nachází v menu Monitoring. K pozastavení činnosti programu pak slouží tlačítko Pause, které je v tomtéž menu.
 
 #Výstup z programu
-Činnost programu je vypisována současně na obrazovku (výpis do textového pole v okně programu) a do rotujících logovacích souborů (podrobněji). Jeden logovací soubor je určený pro ladící informace o činnosti hlavních částí programu. Dále pak má každá jednotlivá instance PeerFile vyhrazen vlastní soubor pro výpis své činnosti. 
-POPSAT - kde se ty soubory vytvářejí atp!!!
+Činnost programu je vypisována současně na obrazovku (výpis do textového pole v okně programu) a do rotujících logovacích souborů (podrobněji). Jeden logovací soubor je určený pro ladící informace o činnosti hlavních částí programu. Dále pak má každá jednotlivá instance PeerFile vyhrazen vlastní soubor pro výpis své činnosti. Soubory jsou ukládány do adresáře logs, který je vytvořen v kořenovém adresáři spustitelného souboru aplikace.
