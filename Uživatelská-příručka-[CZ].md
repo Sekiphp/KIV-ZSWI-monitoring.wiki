@@ -5,10 +5,10 @@ Ke spuštění programu dojde po zapnutí souboru s příponou .jar nebo alterna
 _**[IMG 1]:** Ukázka programu po jeho spuštění_
 
 ### Zapnutí / vypnutí monitoringu
-Po spuštění programu je jeho činnost pozastavena, dokud nedojde k jejímu zapnutí pomocí menu **Monitoring** a vybráním položky **Start**. Alternativní možností je použít **klávesovou zkratku F1**.
+Po spuštění programu je jeho činnost pozastavena, dokud nedojde k jejímu zapnutí pomocí menu **Monitoring** a kliknutím na položku **Start**. Alternativní možností pro spuštění je použít **klávesovou zkratku F1**. Poté v závislosti na nastavení programu dojde k postupnému načítání informací o přidaných instancích.
 
 ### Výstup z programu
-
+Výstup z programu je dvojího typu. Prvním typem je neustále se obnovující výpis do okna programu. Další způsob je logování do rotujících souborů, kde se po vypršení nastavené kapacity začnou odmazávat nejstarší data. Ve výchozím nastavení je **XXXXX doplnit něco o souborech XXXXX**.
 
 ## Přidání nové instance
 
