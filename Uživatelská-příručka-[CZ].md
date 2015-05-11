@@ -13,8 +13,19 @@ Výstup z programu je dvojího typu. Prvním typem je neustále se obnovující 
 ![Run](https://raw.githubusercontent.com/Sekiphp/ZSWI_monitoring/master/screenshots/run.PNG)
 _**[IMG 2]:** Ukázka běžícího programu (- instance nejsou dostupné)_
 
-## Přidání nové instance
+![File output](https://raw.githubusercontent.com/Sekiphp/ZSWI_monitoring/master/screenshots/log4j_output.PNG)
+_**[IMG 3]:** Ukázka výstupu do souboru_
 
-## Další možnosti programu
+### Přidání nové instance
+Přidání nové instance je poměrně složitá věc vyžadující programátorský zásah z důvodu rozdílných struktur výstupních dat a potřeby customizace výstupu pro každou instanci. Minimálně je nutné upravit soubory:
+* application_context.xml
+* MainWindow.java
+* Monitoring.java
+* TypeMonitoring.java
+* UrlFactory.java
+
++ vytvořit příslušný soubor pro výstupní formátování v balíčku library
+
+### Další možnosti programu
 
 ### Export / import filtrů
