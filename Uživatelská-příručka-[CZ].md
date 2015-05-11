@@ -10,6 +10,9 @@ Po spuštění programu je jeho činnost pozastavena, dokud nedojde k jejímu za
 ### Výstup z programu
 Výstup z programu je dvojího typu. Prvním typem je neustále se obnovující výpis do okna programu. Další způsob je logování do rotujících souborů, kde se po vypršení nastavené kapacity začnou odmazávat nejstarší data. Ve výchozím nastavení je **XXXXX doplnit něco o souborech XXXXX**.
 
+![Run](https://raw.githubusercontent.com/Sekiphp/ZSWI_monitoring/master/screenshots/run.PNG)
+_**[IMG 2]:** Ukázka běžícího programu (- instance nejsou dostupné)_
+
 ## Přidání nové instance
 
 ## Další možnosti programu
