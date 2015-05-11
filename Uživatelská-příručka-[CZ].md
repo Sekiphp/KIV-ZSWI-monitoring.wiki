@@ -37,3 +37,6 @@ Program umožňuje u každé instance upravit dobu, po které program znovu poš
 Na obrázku vidíte dialogové okno, kde lze nastavit čas, po kterém se bude obnovovat zvolená instance. Okno lze vyvolat dvojklikem na danou instanci v levém menu.
 ![Custom time period](https://raw.githubusercontent.com/Sekiphp/ZSWI_monitoring/master/screenshots/customtime.PNG)
 _**[IMG 4]:** Nastavení času obnovení pro danou instanci_
+
+## Ukončení programu
+Program se ukončuje klasicky křížkem v okně nebo zkratkou ALT+F4, poté Vám dialog nabídne uložení filtrů a ukončení nebo ukončit bez ukládání.
