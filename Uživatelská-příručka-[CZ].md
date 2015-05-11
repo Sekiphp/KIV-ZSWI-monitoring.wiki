@@ -26,6 +26,14 @@ Přidání nové instance je poměrně složitá věc vyžadující programátor
 * vytvořit příslušný soubor pro výstupní formátování v balíčku library
 
 # Další možnosti programu
+## Filtry
+Pro pohodlnou práci s programem na více počítačích, je možné zejména v případě, že program monitoruje velké množství instancí využít možnosti importovat / exportovat filtry včetně nastavení času, po kterém se má daná instance obnovovat.
 
+Při použití tlačítka **Save** nebo **Save as** dojde k exportu zaškrtnutých filtrů na vybrané umístění.
+
+## Úprava času obnovení výstupu
+Program umožňuje u každé instance upravit dobu, po které program znovu pošle request na danou instanci a získá response. Tato volba je vytvořena z důvodu, šetření prostředků programu, protože lze nastavit, aby se data pro různé instance nenačítala najednou ale postupně, čímž lze při obrovském počtu instancí zamezit zamrznutí programu.
+
+Na obrázku vidíte dialogové okno, kde lze nastavit čas, po kterém se bude obnovovat zvolená instance. Okno lze vyvolat dvojklikem na danou instanci v levém menu.
 ![Custom time period](https://raw.githubusercontent.com/Sekiphp/ZSWI_monitoring/master/screenshots/customtime.PNG)
 _**[IMG 4]:** Nastavení času obnovení pro danou instanci_
