@@ -23,7 +23,9 @@ Přidání nové instance je poměrně složitá věc vyžadující programátor
 * Monitoring.java
 * TypeMonitoring.java
 * UrlFactory.java
-
-+ vytvořit příslušný soubor pro výstupní formátování v balíčku library
+* vytvořit příslušný soubor pro výstupní formátování v balíčku library
 
 # Další možnosti programu
+
+![Custom time period](https://raw.githubusercontent.com/Sekiphp/ZSWI_monitoring/master/screenshots/customtime.PNG)
+_**[IMG 4]:** Nastavení času obnovení pro danou instanci_
