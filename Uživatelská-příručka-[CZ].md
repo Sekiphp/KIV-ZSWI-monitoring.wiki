@@ -8,7 +8,7 @@ _**[IMG 1]:** Ukázka programu po jeho spuštění_
 Po spuštění programu je jeho činnost pozastavena, dokud nedojde k jejímu zapnutí pomocí menu **Monitoring** a kliknutím na položku **Start**. Alternativní možností pro spuštění je použít **klávesovou zkratku F1**. Poté v závislosti na nastavení programu dojde k postupnému načítání informací o přidaných instancích.
 
 # Výstup z programu
-Výstup z programu je dvojího typu. Prvním typem je neustále se obnovující výpis do okna programu. Další způsob je logování do rotujících souborů, kde se po vypršení nastavené kapacity začnou odmazávat nejstarší data. Ve výchozím nastavení je **XXXXX doplnit něco o souborech XXXXX**.
+Výstup z programu je dvojího typu. Prvním typem je neustále se obnovující výpis do okna programu. Další způsob je logování do rotujících souborů, kde se po vypršení nastavené kapacity začnou odmazávat nejstarší data. Ve výchozím nastavení jsou soubory vytvořeny ve složce logs, která se nachází v kořenovém adresáři spustitelného souboru aplikace. Soubory "application-log_#.txt" (kde "#" značí číslo v rozsahu 1-5, určující pořadí souboru) obsahují logy činnosti nosné části aplikace. Ostatní soubory obsahují logy činnosti jednotlivých instancí PeerFile.
 
 ![Run](https://raw.githubusercontent.com/Sekiphp/ZSWI_monitoring/master/screenshots/run.PNG)
 _**[IMG 2]:** Ukázka běžícího programu (- instance nejsou dostupné)_
